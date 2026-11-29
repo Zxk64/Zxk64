@@ -1,16 +1,17 @@
-## Hi there 👋
+# Salut, moi c'est Zakaria
 
-<!--
-**Zxk64/Zxk64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis étudiant en informatique (profil génie logiciel) au Collège de Bois-de-Boulogne, à Montréal. Je finis mon DEC en 2027 et après je continue à l'université.
 
-Here are some ideas to get you started:
+Ici je mets surtout mes projets perso, ceux que je fais en dehors des cours pour progresser.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En ce moment
+
+- Je travaille sur [MuskuTracker](https://github.com/Zxk64/MuskuTracker), une app Java pour noter mes séances de musculation
+- J'apprends JavaFX pour lui faire une vraie interface
+- Je cherche un stage en développement logiciel à Montréal
+
+## Ce que j'utilise
+
+[![Technologies](https://skillicons.dev/icons?i=java,js,react,mysql,sqlite,git,idea)](https://skillicons.dev)
+
+Java, JavaScript, React, SQL, SQLite, Git, IntelliJ
