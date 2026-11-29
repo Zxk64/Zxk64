@@ -10,8 +10,15 @@ This is where I put my personal projects, the ones I build outside of class to g
 - Learning JavaFX to give it a real interface
 - Looking for a software development internship in Montreal
 
-## What I use
+## What I know
 
-[![Tech](https://skillicons.dev/icons?i=java,js,react,mysql,sqlite,git,idea)](https://skillicons.dev)
+- Java and object-oriented programming
+- Web: HTML, CSS, JavaScript, React
+- Databases: Oracle SQL, SQLite
+- Mobile: Android
+- Games: Unity (C#)
+- Linux and networking basics
+- Git and GitHub
+- Also: app security, software maintenance, team projects
 
-Java, JavaScript, React, SQL, SQLite, Git, IntelliJ
+[![Tech](https://skillicons.dev/icons?i=java,html,css,js,react,sqlite,androidstudio,unity,cs,linux,git,idea)](https://skillicons.dev)
