@@ -1,17 +1,17 @@
-# Salut, moi c'est Zakaria
+# Hi, I'm Zakaria
 
-Je suis étudiant en informatique (profil génie logiciel) au Collège de Bois-de-Boulogne, à Montréal. Je finis mon DEC en 2027 et après je continue à l'université.
+I'm a computer science student (software engineering) at Collège de Bois-de-Boulogne in Montreal. I finish my DEC in 2027 and then I'm going to university.
 
-Ici je mets surtout mes projets perso, ceux que je fais en dehors des cours pour progresser.
+This is where I put my personal projects, the ones I build outside of class to get better.
 
-## En ce moment
+## Right now
 
-- Je travaille sur [MuskuTracker](https://github.com/Zxk64/MuskuTracker), une app Java pour noter mes séances de musculation
-- J'apprends JavaFX pour lui faire une vraie interface
-- Je cherche un stage en développement logiciel à Montréal
+- Working on [MuskuTracker](https://github.com/Zxk64/MuskuTracker), a Java app to log my gym sessions
+- Learning JavaFX to give it a real interface
+- Looking for a software development internship in Montreal
 
-## Ce que j'utilise
+## What I use
 
-[![Technologies](https://skillicons.dev/icons?i=java,js,react,mysql,sqlite,git,idea)](https://skillicons.dev)
+[![Tech](https://skillicons.dev/icons?i=java,js,react,mysql,sqlite,git,idea)](https://skillicons.dev)
 
 Java, JavaScript, React, SQL, SQLite, Git, IntelliJ
